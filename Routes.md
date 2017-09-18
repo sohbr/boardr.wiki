@@ -36,5 +36,6 @@
 * /explore - explore feed, homepage
 * /users/:user_id - photo index
 * /users/:user_id/albums - album index
+* /users/:user_id/albums/:album_id - album show
 * /search - tags search
 
