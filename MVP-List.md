@@ -9,7 +9,6 @@ Boardr, a Flickr clone, is a photo-sharing and hosting service for the snowboard
 ### 4. Photos
 
 * Users can create, view (index and show), and edit photos
-* Users can 'like' chirps, the like count is displayed for each chirp
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
