@@ -27,3 +27,7 @@
 ### tags
 * POST:   /api/tags
 * DELETE:   /api/tags
+
+******
+
+## Frontend Routes
