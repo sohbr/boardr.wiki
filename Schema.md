@@ -1,6 +1,5 @@
 ## users
-
-column | name | data type | details  
+column name | data type | details  
 --- | --- | ---
 id | integer | not null, primary key
 username | string | not null, indexed
@@ -11,7 +10,6 @@ session_token | string | not null, indexed, unique
 created_at | datetime | not null
 
 ## chirps
-
 column name	|data type	|details
 --- | --- | ---
 id	integer	not null, primary key
