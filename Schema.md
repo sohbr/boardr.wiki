@@ -1,6 +1,6 @@
 ## users
-
-column name |data type | details
+```
+column name | data type | details  
 id	integer	not null, primary key
 username	string	not null, indexed
 email	string	not null, indexed, unique
