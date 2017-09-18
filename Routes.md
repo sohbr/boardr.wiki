@@ -3,15 +3,20 @@
 
 ## API Endpoints
 ### users
-* POST: /api/users - sign up
+* POST:   /api/users - sign up
 
-* GET: /api/users/:user_id/ - returns user photo index
-* POST: /api/users/:user_id/photos - creates photo
-* PATCH: /api/users/:user_id/photos/:photo_id - edits photo
+* GET:   /api/users/:user_id/ - returns user photo index
+* POST:   /api/users/:user_id/photos - creates photo
+* PATCH:   /api/users/:user_id/photos/:photo_id - edits photo
+* DELETE:   /api/users/:user_id/photos/:photo_id - delete photo
+
+* GET:   /api/users/:user_id/albums - returns user album index
+* POST:   /api/users/:user_id/albums - creates album
+* GET:   /api/users/:user_id/albums/album_id - returns album show page
 
 ### session
-* POST: /api/session - log in
-* DELETE: /api/session - log out
+* POST:   /api/session - log in
+* DELETE:   /api/session - log out
 
 ### photos
-* GET: /api/photos/:id - returns photo show page
+* GET:   /api/photos/:id - returns photo show page
