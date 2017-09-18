@@ -5,6 +5,6 @@ Welcome to the Boardr wiki!
 * [MVP list](https://github.com/sohbr/boardr/wiki/MVP-List)
 * [Wireframes](https://github.com/sohbr/boardr/wiki/Wireframes)
 * [Component Hierarchy](https://github.com/sohbr/boardr/wiki/Component-Hierarchy)
-* Sample State
-* Routes
-* Schema
+* [Sample State](https://github.com/sohbr/boardr/wiki/Sample-State)
+* [Routes](https://github.com/sohbr/boardr/wiki/Routes)
+* [Schema](https://github.com/sohbr/boardr/wiki/Schema)
