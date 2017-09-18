@@ -5,7 +5,6 @@
       50: {
         id: 50,
         username: "username",
-        password_digest: "digest string",
         email: "email string",
         created_on: "09/09/2009",
       },
