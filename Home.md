@@ -1,1 +1,10 @@
-Welcome to the boardr wiki!
+Welcome to the Boardr wiki!
+
+
+# Boardr Proposal
+* MVP list
+* Wireframes
+* Component Hierarchy
+* Sample State
+* Routes
+* Schema
