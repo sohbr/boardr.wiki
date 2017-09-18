@@ -1,7 +1,7 @@
-{
-  Entities: {
-    Photos: {
-    },
+{      
+  Entities: { . 
+    Photos: { . 
+    },  
     Albums: {
     },
     Comments: {
