@@ -33,7 +33,7 @@
     tags: {
       id: 5,
       tag_name: "string",
-      photo_id: [1, 2, 3, 5],
+      photo_id: [1, 2, 3, 5]
    
     }  
   },  
