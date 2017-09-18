@@ -1,6 +1,5 @@
 ## users
-
-column name | data type | details  
+column | name | data type | details  
 --- | --- | ---
 id | integer | not null, primary key
 username | string | not null, indexed
@@ -10,9 +9,9 @@ password_digest | string | not null
 session_token | string | not null, indexed, unique
 created_at | datetime | not null
 
-chirps
-
-column name	data type	details
+## chirps
+column name	|data type	|details
+--- | --- | ---
 id	integer	not null, primary key
 body	string	not null
 author_id	integer	not null, indexed, foreign key
