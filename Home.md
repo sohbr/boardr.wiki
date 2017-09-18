@@ -3,7 +3,7 @@ Welcome to the Boardr wiki!
 
 # Boardr Proposal
 * [MVP list](https://github.com/sohbr/boardr/wiki/MVP-List)
-* Wireframes
+* [Wireframes](https://github.com/sohbr/boardr/wiki/Wireframes)
 * Component Hierarchy
 * Sample State
 * Routes
