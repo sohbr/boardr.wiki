@@ -23,3 +23,7 @@
 
 ### photos
 * GET:   /api/photos/:id - returns photo show page
+
+### tags
+* POST:   /api/tags
+* DELETE:   /api/tags
