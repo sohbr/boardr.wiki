@@ -8,8 +8,6 @@
   
   #### photos
   * POST:   /api/users/:user_id/photos - creates photo
-  * PATCH:   /api/users/:user_id/photos/:photo_id - edits photo
-  * DELETE:   /api/users/:user_id/photos/:photo_id - delete photo
 
   #### albums
   * GET:   /api/users/:user_id/albums - returns user album index
@@ -22,6 +20,8 @@
 
 ### photos
 * GET:   /api/photos/:id - returns photo show page
+* PATCH:   /api/photos/:photo_id - edits photo
+* DELETE:   /api/photos/:photo_id - delete photo
 
 ### tags
 * GET:   /api/tags - tags search
