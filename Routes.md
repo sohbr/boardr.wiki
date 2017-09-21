@@ -10,9 +10,7 @@
   * POST:   /api/users/:user_id/photos - creates photo
 
   #### albums
-  * GET:   /api/users/:user_id/albums - returns user album index
   * POST:   /api/users/:user_id/albums - creates album
-  * GET:   /api/users/:user_id/albums/album_id - returns album show page
 
 ### session
 * POST:   /api/session - log in
@@ -22,6 +20,10 @@
 * GET:   /api/photos/:id - returns photo show page
 * PATCH:   /api/photos/:photo_id - edits photo
 * DELETE:   /api/photos/:photo_id - delete photo
+
+### albums
+* GET:   /api/albums - returns user album index
+* GET:   /api/albums/album_id - returns album show page
 
 ### tags
 * GET:   /api/tags - tags search
