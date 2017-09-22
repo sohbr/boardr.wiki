@@ -7,6 +7,7 @@
 * GET:   /api/users/:user_id/ - returns user photo index
   
   #### photos
+  * GET:   /api/users/:user_id/photos - user's photos index
   * POST:   /api/users/:user_id/photos - creates photo
 
   #### albums
