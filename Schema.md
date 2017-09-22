@@ -61,6 +61,7 @@ column name | data type | details
 --- | --- | ---
 id | integer | not null, primary key
 tag_name | string | not null
-photo_id | integer | not null, foreign key
+item_id | integer | not null, foreign key
+item | string | not null
 
-* tags belong_to photos
+* tags belong_to photos and albums
