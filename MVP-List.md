@@ -29,7 +29,7 @@ Boardr, a Flickr clone, is a photo-sharing and hosting service for the snowboard
 
 ### 7. Tags
 
-* Photos can be tagged with keywords that can be used to search
+* Photos can be tagged with keywords
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
